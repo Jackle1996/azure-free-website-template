@@ -1,0 +1,17 @@
+{
+  "if": {
+    "allOf": [
+      {
+        "field": "type",
+        "equals": "Microsoft.Web/staticSites"
+      },
+      {
+        "field": "Microsoft.Web/staticSites/sku.name",
+        "notEquals": "Free"
+      }
+    ]
+  },
+  "then": {
+    "effect": "deny"
+  }
+}

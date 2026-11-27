@@ -1,0 +1,10 @@
+{
+  "listOfResourceTypesAllowed": {
+    "value": [
+      "Microsoft.Web/staticSites"
+    ]
+  },
+  "effect": {
+    "value": "Deny"
+  }
+}

@@ -1,0 +1,19 @@
+# Secrets and local settings: never commit these
+.env
+.env.*
+*.publishsettings
+swa-cli.config.json
+
+# Azure Static Web Apps CLI (local preview)
+.swa/
+
+# Editors
+.vscode/
+.idea/
+.vs/
+*.swp
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
